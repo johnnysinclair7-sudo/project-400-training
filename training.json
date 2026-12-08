@@ -107,7 +107,7 @@
       ],
       "pace_zones": null,
       "lthr": 172,
-      "icu_resting_hr": 41,
+      "icu_resting_hr": 42,
       "icu_weight": 79.0,
       "icu_power_zones": [
         55,
@@ -121,7 +121,7 @@
       "icu_sweet_spot_min": 84,
       "icu_sweet_spot_max": 97,
       "icu_power_spike_threshold": null,
-      "trimp": 56.426197,
+      "trimp": 55.74757,
       "icu_warmup_time": 1200,
       "icu_cooldown_time": 600,
       "icu_chat_id": null,
@@ -118390,7 +118390,7 @@
       ],
       "pace_zones": null,
       "lthr": 172,
-      "icu_resting_hr": 41,
+      "icu_resting_hr": 42,
       "icu_weight": 79.0,
       "icu_power_zones": [
         55,
@@ -118404,7 +118404,7 @@
       "icu_sweet_spot_min": 84,
       "icu_sweet_spot_max": 97,
       "icu_power_spike_threshold": null,
-      "trimp": 56.426197,
+      "trimp": 55.74757,
       "icu_warmup_time": 1200,
       "icu_cooldown_time": 600,
       "icu_chat_id": null,
@@ -665358,7 +665358,7 @@
           "pMax": 1162.5326
         }
       ],
-      "updated": "2026-12-07T18:44:19.192+00:00",
+      "updated": "2026-12-08T06:00:52.002+00:00",
       "weight": null,
       "restingHR": 41,
       "hrv": 44.0,
@@ -665389,8 +665389,8 @@
       "abdomen": null,
       "vo2max": 61.0,
       "comments": null,
-      "steps": 19110,
-      "floorsClimbed": 31,
+      "steps": 22060,
+      "floorsClimbed": 35,
       "respiration": null,
       "carbohydrates": null,
       "protein": null,
@@ -665414,17 +665414,17 @@
           "pMax": 1162.5326
         }
       ],
-      "updated": "2026-12-07T17:21:00.533+00:00",
+      "updated": "2026-12-08T06:13:21.807+00:00",
       "weight": null,
-      "restingHR": null,
-      "hrv": null,
+      "restingHR": 42,
+      "hrv": 45.0,
       "hrvSDNN": null,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": null,
-      "sleepScore": null,
-      "sleepQuality": null,
+      "sleepSecs": 25500,
+      "sleepScore": 76.0,
+      "sleepQuality": 3,
       "avgSleepingHR": null,
       "soreness": null,
       "fatigue": null,
@@ -665445,7 +665445,7 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": null,
+      "steps": 109,
       "floorsClimbed": null,
       "respiration": null,
       "carbohydrates": null,
@@ -665453,7 +665453,7 @@
       "fatTotal": null,
       "locked": null,
       "tempWeight": true,
-      "tempRestingHR": true
+      "tempRestingHR": false
     }
   ],
   "power_curves": {
