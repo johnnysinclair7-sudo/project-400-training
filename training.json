@@ -1,9 +1,9 @@
 {
   "athlete_id": "i597214",
-  "generated_date": "2026-12-12",
+  "generated_date": "2026-12-13",
   "period": {
-    "from": "2025-12-12",
-    "to": "2026-12-12"
+    "from": "2025-12-13",
+    "to": "2026-12-13"
   },
   "activities": [
     {
@@ -648221,62 +648221,6 @@
   ],
   "wellness": [
     {
-      "id": "2025-12-12",
-      "ctl": 0.0,
-      "atl": 0.0,
-      "rampRate": 0.0,
-      "ctlLoad": 0.0,
-      "atlLoad": 0.0,
-      "sportInfo": [
-        {
-          "type": "Ride",
-          "eftp": null,
-          "wPrime": null,
-          "pMax": null
-        }
-      ],
-      "updated": "2026-06-05T06:06:50.249+00:00",
-      "weight": null,
-      "restingHR": 37,
-      "hrv": 71.0,
-      "hrvSDNN": null,
-      "menstrualPhase": null,
-      "menstrualPhasePredicted": null,
-      "kcalConsumed": null,
-      "sleepSecs": 19020,
-      "sleepScore": 62.0,
-      "sleepQuality": 3,
-      "avgSleepingHR": null,
-      "soreness": null,
-      "fatigue": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "spO2": null,
-      "systolic": null,
-      "diastolic": null,
-      "hydration": null,
-      "hydrationVolume": null,
-      "readiness": null,
-      "baevskySI": null,
-      "bloodGlucose": null,
-      "lactate": null,
-      "bodyFat": null,
-      "abdomen": null,
-      "vo2max": null,
-      "comments": null,
-      "steps": 12602,
-      "floorsClimbed": null,
-      "respiration": null,
-      "carbohydrates": null,
-      "protein": null,
-      "fatTotal": null,
-      "locked": null,
-      "tempWeight": false,
-      "tempRestingHR": false
-    },
-    {
       "id": "2025-12-13",
       "ctl": 0.0,
       "atl": 0.0,
@@ -668715,6 +668659,62 @@
       "locked": null,
       "tempWeight": true,
       "tempRestingHR": false
+    },
+    {
+      "id": "2026-12-13",
+      "ctl": 88.80895,
+      "atl": 93.91697,
+      "rampRate": 0.0949707,
+      "ctlLoad": 0.0,
+      "atlLoad": 0.0,
+      "sportInfo": [
+        {
+          "type": "Ride",
+          "eftp": 343.4096,
+          "wPrime": 29353.672,
+          "pMax": 1161.3701
+        }
+      ],
+      "updated": "2026-12-12T12:29:36.581+00:00",
+      "weight": null,
+      "restingHR": null,
+      "hrv": null,
+      "hrvSDNN": null,
+      "menstrualPhase": null,
+      "menstrualPhasePredicted": null,
+      "kcalConsumed": null,
+      "sleepSecs": null,
+      "sleepScore": null,
+      "sleepQuality": null,
+      "avgSleepingHR": null,
+      "soreness": null,
+      "fatigue": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "spO2": null,
+      "systolic": null,
+      "diastolic": null,
+      "hydration": null,
+      "hydrationVolume": null,
+      "readiness": null,
+      "baevskySI": null,
+      "bloodGlucose": null,
+      "lactate": null,
+      "bodyFat": null,
+      "abdomen": null,
+      "vo2max": null,
+      "comments": null,
+      "steps": null,
+      "floorsClimbed": null,
+      "respiration": null,
+      "carbohydrates": null,
+      "protein": null,
+      "fatTotal": null,
+      "locked": null,
+      "tempWeight": false,
+      "tempRestingHR": false
     }
   ],
   "power_curves": {
@@ -668725,8 +668725,8 @@
             "id": "42d",
             "after_kj": 0,
             "label": "42 days",
-            "start_date_local": "2026-11-01T00:00:00",
-            "end_date_local": "2026-12-13T00:00:00",
+            "start_date_local": "2026-11-02T00:00:00",
+            "end_date_local": "2026-12-14T00:00:00",
             "days": 43,
             "moving_time": 0,
             "training_load": 0,
@@ -670392,8 +670392,8 @@
             "id": "42d",
             "after_kj": 0,
             "label": "42 days",
-            "start_date_local": "2026-11-01T00:00:00",
-            "end_date_local": "2026-12-13T00:00:00",
+            "start_date_local": "2026-11-02T00:00:00",
+            "end_date_local": "2026-12-14T00:00:00",
             "days": 43,
             "moving_time": 0,
             "training_load": 0,
@@ -672061,8 +672061,8 @@
             "id": "84d",
             "after_kj": 0,
             "label": "84 days",
-            "start_date_local": "2026-09-20T00:00:00",
-            "end_date_local": "2026-12-13T00:00:00",
+            "start_date_local": "2026-09-21T00:00:00",
+            "end_date_local": "2026-12-14T00:00:00",
             "days": 85,
             "moving_time": 0,
             "training_load": 0,
@@ -673755,6 +673755,16 @@
             "start_date_local": "2026-09-28T06:34:30",
             "race": false
           },
+          "i189280158": {
+            "id": "i189280158",
+            "name": "Morning Ride",
+            "distance": 38669.3,
+            "moving_time": 4766,
+            "training_load": 46,
+            "icu_weight": 78.5,
+            "start_date_local": "2026-09-22T06:28:29",
+            "race": false
+          },
           "i196699841": {
             "id": "i196699841",
             "name": "Lambeth Road Cycling",
@@ -673805,16 +673815,6 @@
             "start_date_local": "2026-12-03T16:05:57",
             "race": false
           },
-          "i188438658": {
-            "id": "i188438658",
-            "name": "Lambeth Road Cycling",
-            "distance": 82844.59,
-            "moving_time": 8713,
-            "training_load": 103,
-            "icu_weight": 78.5,
-            "start_date_local": "2026-09-20T07:08:32",
-            "race": false
-          },
           "i214904707": {
             "id": "i214904707",
             "name": "Zwift - Race: Stage 3 - Zwift Epic - Watt Goes Up Must Come Down (A)",
@@ -673833,6 +673833,16 @@
             "training_load": 121,
             "icu_weight": 79.0,
             "start_date_local": "2026-12-01T00:04:11",
+            "race": false
+          },
+          "20381973768": {
+            "id": "20381973768",
+            "name": "Zwift - Tempus Fugit in Watopia",
+            "distance": 8625.3,
+            "moving_time": 877,
+            "training_load": 10,
+            "icu_weight": 78.5,
+            "start_date_local": "2026-09-29T18:34:57",
             "race": false
           },
           "i189323183": {
@@ -673873,8 +673883,8 @@
             "id": "84d",
             "after_kj": 0,
             "label": "84 days",
-            "start_date_local": "2026-09-20T00:00:00",
-            "end_date_local": "2026-12-13T00:00:00",
+            "start_date_local": "2026-09-21T00:00:00",
+            "end_date_local": "2026-12-14T00:00:00",
             "days": 85,
             "moving_time": 0,
             "training_load": 0,
@@ -675567,6 +675577,16 @@
             "start_date_local": "2026-09-28T06:34:30",
             "race": false
           },
+          "i189280158": {
+            "id": "i189280158",
+            "name": "Morning Ride",
+            "distance": 38669.3,
+            "moving_time": 4766,
+            "training_load": 46,
+            "icu_weight": 78.5,
+            "start_date_local": "2026-09-22T06:28:29",
+            "race": false
+          },
           "i196699841": {
             "id": "i196699841",
             "name": "Lambeth Road Cycling",
@@ -675617,16 +675637,6 @@
             "start_date_local": "2026-12-03T16:05:57",
             "race": false
           },
-          "i188438658": {
-            "id": "i188438658",
-            "name": "Lambeth Road Cycling",
-            "distance": 82844.59,
-            "moving_time": 8713,
-            "training_load": 103,
-            "icu_weight": 78.5,
-            "start_date_local": "2026-09-20T07:08:32",
-            "race": false
-          },
           "i214904707": {
             "id": "i214904707",
             "name": "Zwift - Race: Stage 3 - Zwift Epic - Watt Goes Up Must Come Down (A)",
@@ -675645,6 +675655,16 @@
             "training_load": 121,
             "icu_weight": 79.0,
             "start_date_local": "2026-12-01T00:04:11",
+            "race": false
+          },
+          "20381973768": {
+            "id": "20381973768",
+            "name": "Zwift - Tempus Fugit in Watopia",
+            "distance": 8625.3,
+            "moving_time": 877,
+            "training_load": 10,
+            "icu_weight": 78.5,
+            "start_date_local": "2026-09-29T18:34:57",
             "race": false
           },
           "i189323183": {
@@ -675688,8 +675708,8 @@
             "after_kj": 0,
             "label": "All time",
             "start_date_local": "1986-01-01",
-            "end_date_local": "2026-12-13T23:59:59",
-            "days": 233,
+            "end_date_local": "2026-12-14T23:59:59",
+            "days": 234,
             "moving_time": 0,
             "training_load": 0,
             "weight": 79.0,
@@ -677615,8 +677635,8 @@
             "after_kj": 0,
             "label": "All time",
             "start_date_local": "1986-01-01",
-            "end_date_local": "2026-12-13T23:59:59",
-            "days": 233,
+            "end_date_local": "2026-12-14T23:59:59",
+            "days": 234,
             "moving_time": 0,
             "training_load": 0,
             "weight": 79.0,
@@ -679540,7 +679560,7 @@
   "power_curve_summary": [
     {
       "period": "42d",
-      "generated_date": "2026-12-12",
+      "generated_date": "2026-12-13",
       "5s": 708,
       "15s": 594,
       "30s": 520,
@@ -679554,7 +679574,7 @@
     },
     {
       "period": "84d",
-      "generated_date": "2026-12-12",
+      "generated_date": "2026-12-13",
       "5s": 1029,
       "15s": 878,
       "30s": 821,
@@ -679568,7 +679588,7 @@
     },
     {
       "period": "all",
-      "generated_date": "2026-12-12",
+      "generated_date": "2026-12-13",
       "5s": 1165,
       "15s": 1000,
       "30s": 821,
