@@ -7,6 +7,13 @@
   },
   "activities": [
     {
+      "id": "21374303285",
+      "icu_athlete_id": "i597214",
+      "start_date_local": "2026-12-17T06:29:18",
+      "source": "STRAVA",
+      "_note": "STRAVA activities are not available via the API"
+    },
+    {
       "id": "21367443265",
       "icu_athlete_id": "i597214",
       "start_date_local": "2026-12-16T15:26:59",
@@ -679582,7 +679589,7 @@
           "pMax": 1161.3701
         }
       ],
-      "updated": "2026-12-16T20:52:31.126+00:00",
+      "updated": "2026-12-17T06:00:23.790+00:00",
       "weight": null,
       "restingHR": 43,
       "hrv": 49.0,
@@ -679613,7 +679620,7 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 11093,
+      "steps": 11273,
       "floorsClimbed": 7,
       "respiration": null,
       "carbohydrates": null,
@@ -679638,17 +679645,17 @@
           "pMax": 1161.3701
         }
       ],
-      "updated": "2026-12-16T12:10:31.710+00:00",
+      "updated": "2026-12-17T10:06:32.547+00:00",
       "weight": null,
-      "restingHR": null,
-      "hrv": null,
+      "restingHR": 45,
+      "hrv": 40.0,
       "hrvSDNN": null,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": null,
-      "sleepScore": null,
-      "sleepQuality": null,
+      "sleepSecs": 27540,
+      "sleepScore": 56.0,
+      "sleepQuality": 4,
       "avgSleepingHR": null,
       "soreness": null,
       "fatigue": null,
@@ -679669,14 +679676,14 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": null,
-      "floorsClimbed": null,
+      "steps": 3216,
+      "floorsClimbed": 11,
       "respiration": null,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
       "locked": null,
-      "tempWeight": false,
+      "tempWeight": true,
       "tempRestingHR": false
     }
   ],
