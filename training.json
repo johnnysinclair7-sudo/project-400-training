@@ -713477,7 +713477,7 @@
           "pMax": 1150.9597
         }
       ],
-      "updated": "2026-12-29T21:39:36.015+00:00",
+      "updated": "2026-12-30T07:36:46.931+00:00",
       "weight": null,
       "restingHR": 47,
       "hrv": 32.0,
@@ -713508,8 +713508,8 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 1131,
-      "floorsClimbed": 6,
+      "steps": 11506,
+      "floorsClimbed": 25,
       "respiration": null,
       "carbohydrates": null,
       "protein": null,
