@@ -1,9 +1,9 @@
 {
   "athlete_id": "i597214",
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "period": {
-    "from": "2025-12-30",
-    "to": "2026-12-30"
+    "from": "2025-12-31",
+    "to": "2026-12-31"
   },
   "activities": [
     {
@@ -693023,62 +693023,6 @@
   ],
   "wellness": [
     {
-      "id": "2025-12-30",
-      "ctl": 0.0,
-      "atl": 0.0,
-      "rampRate": 0.0,
-      "ctlLoad": 0.0,
-      "atlLoad": 0.0,
-      "sportInfo": [
-        {
-          "type": "Ride",
-          "eftp": null,
-          "wPrime": null,
-          "pMax": null
-        }
-      ],
-      "updated": "2026-06-05T06:06:50.249+00:00",
-      "weight": null,
-      "restingHR": 39,
-      "hrv": 67.0,
-      "hrvSDNN": null,
-      "menstrualPhase": null,
-      "menstrualPhasePredicted": null,
-      "kcalConsumed": null,
-      "sleepSecs": 24820,
-      "sleepScore": 80.0,
-      "sleepQuality": 2,
-      "avgSleepingHR": null,
-      "soreness": null,
-      "fatigue": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "spO2": null,
-      "systolic": null,
-      "diastolic": null,
-      "hydration": null,
-      "hydrationVolume": null,
-      "readiness": null,
-      "baevskySI": null,
-      "bloodGlucose": null,
-      "lactate": null,
-      "bodyFat": null,
-      "abdomen": null,
-      "vo2max": 65.0,
-      "comments": null,
-      "steps": 10795,
-      "floorsClimbed": null,
-      "respiration": null,
-      "carbohydrates": null,
-      "protein": null,
-      "fatTotal": null,
-      "locked": null,
-      "tempWeight": false,
-      "tempRestingHR": false
-    },
-    {
       "id": "2025-12-31",
       "ctl": 0.0,
       "atl": 0.0,
@@ -713477,7 +713421,7 @@
           "pMax": 1150.9597
         }
       ],
-      "updated": "2026-12-30T07:36:46.931+00:00",
+      "updated": "2026-12-30T18:48:12.439+00:00",
       "weight": null,
       "restingHR": 47,
       "hrv": 32.0,
@@ -713508,14 +713452,70 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 11506,
-      "floorsClimbed": 25,
+      "steps": 13807,
+      "floorsClimbed": 43,
       "respiration": null,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
       "locked": null,
       "tempWeight": true,
+      "tempRestingHR": false
+    },
+    {
+      "id": "2026-12-31",
+      "ctl": 83.89555,
+      "atl": 60.972385,
+      "rampRate": -6.4470596,
+      "ctlLoad": 0.0,
+      "atlLoad": 0.0,
+      "sportInfo": [
+        {
+          "type": "Ride",
+          "eftp": 339.99097,
+          "wPrime": 29061.455,
+          "pMax": 1149.8087
+        }
+      ],
+      "updated": "2026-12-30T22:54:28.120+00:00",
+      "weight": null,
+      "restingHR": 46,
+      "hrv": 40.0,
+      "hrvSDNN": null,
+      "menstrualPhase": null,
+      "menstrualPhasePredicted": null,
+      "kcalConsumed": null,
+      "sleepSecs": 26100,
+      "sleepScore": 75.0,
+      "sleepQuality": 3,
+      "avgSleepingHR": null,
+      "soreness": null,
+      "fatigue": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "spO2": null,
+      "systolic": null,
+      "diastolic": null,
+      "hydration": null,
+      "hydrationVolume": null,
+      "readiness": null,
+      "baevskySI": null,
+      "bloodGlucose": null,
+      "lactate": null,
+      "bodyFat": null,
+      "abdomen": null,
+      "vo2max": null,
+      "comments": null,
+      "steps": 2560,
+      "floorsClimbed": 6,
+      "respiration": null,
+      "carbohydrates": null,
+      "protein": null,
+      "fatTotal": null,
+      "locked": null,
+      "tempWeight": false,
       "tempRestingHR": false
     }
   ],
@@ -713527,8 +713527,8 @@
             "id": "42d",
             "after_kj": 0,
             "label": "42 days",
-            "start_date_local": "2026-11-19T00:00:00",
-            "end_date_local": "2026-12-31T00:00:00",
+            "start_date_local": "2026-11-20T00:00:00",
+            "end_date_local": "2027-01-01T00:00:00",
             "days": 43,
             "moving_time": 0,
             "training_load": 0,
@@ -715116,16 +715116,6 @@
             "start_date_local": "2026-12-03T16:05:57",
             "race": false
           },
-          "i213354067": {
-            "id": "i213354067",
-            "name": "Zwift - Watt Goes Up Must Come Down in Watopia",
-            "distance": 48384.59,
-            "moving_time": 5413,
-            "training_load": 77,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-11-19T02:16:13",
-            "race": false
-          },
           "i226557784": {
             "id": "i226557784",
             "name": "Noosa Road Cycling",
@@ -715134,6 +715124,16 @@
             "training_load": 68,
             "icu_weight": 79.0,
             "start_date_local": "2026-12-23T04:53:36",
+            "race": false
+          },
+          "i213558092": {
+            "id": "i213558092",
+            "name": "Zwift - Climb Portal: Col de la Couillole at 100% Elevation in Watopia",
+            "distance": 36337.68,
+            "moving_time": 5940,
+            "training_load": 68,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-11-23T17:35:03",
             "race": false
           },
           "i214904707": {
@@ -715194,8 +715194,8 @@
             "id": "42d",
             "after_kj": 0,
             "label": "42 days",
-            "start_date_local": "2026-11-19T00:00:00",
-            "end_date_local": "2026-12-31T00:00:00",
+            "start_date_local": "2026-11-20T00:00:00",
+            "end_date_local": "2027-01-01T00:00:00",
             "days": 43,
             "moving_time": 0,
             "training_load": 0,
@@ -716783,16 +716783,6 @@
             "start_date_local": "2026-12-03T16:05:57",
             "race": false
           },
-          "i213354067": {
-            "id": "i213354067",
-            "name": "Zwift - Watt Goes Up Must Come Down in Watopia",
-            "distance": 48384.59,
-            "moving_time": 5413,
-            "training_load": 77,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-11-19T02:16:13",
-            "race": false
-          },
           "i226557784": {
             "id": "i226557784",
             "name": "Noosa Road Cycling",
@@ -716801,6 +716791,16 @@
             "training_load": 68,
             "icu_weight": 79.0,
             "start_date_local": "2026-12-23T04:53:36",
+            "race": false
+          },
+          "i213558092": {
+            "id": "i213558092",
+            "name": "Zwift - Climb Portal: Col de la Couillole at 100% Elevation in Watopia",
+            "distance": 36337.68,
+            "moving_time": 5940,
+            "training_load": 68,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-11-23T17:35:03",
             "race": false
           },
           "i214904707": {
@@ -716863,8 +716863,8 @@
             "id": "84d",
             "after_kj": 0,
             "label": "84 days",
-            "start_date_local": "2026-10-08T00:00:00",
-            "end_date_local": "2026-12-31T00:00:00",
+            "start_date_local": "2026-10-09T00:00:00",
+            "end_date_local": "2027-01-01T00:00:00",
             "days": 85,
             "moving_time": 0,
             "training_load": 0,
@@ -718444,14 +718444,14 @@
             "start_date_local": "2026-10-10T07:06:40",
             "race": false
           },
-          "i194933230": {
-            "id": "i194933230",
-            "name": "Zwift - Tempus Fugit in Watopia",
-            "distance": 38209.75,
-            "moving_time": 4395,
-            "training_load": 82,
+          "i195442412": {
+            "id": "i195442412",
+            "name": "Indoor Cycling",
+            "distance": 25733.03,
+            "moving_time": 3607,
+            "training_load": 36,
             "icu_weight": 79.0,
-            "start_date_local": "2026-10-08T06:22:58",
+            "start_date_local": "2026-10-09T13:39:48",
             "race": false
           },
           "i226557784": {
@@ -718632,8 +718632,8 @@
             "id": "84d",
             "after_kj": 0,
             "label": "84 days",
-            "start_date_local": "2026-10-08T00:00:00",
-            "end_date_local": "2026-12-31T00:00:00",
+            "start_date_local": "2026-10-09T00:00:00",
+            "end_date_local": "2027-01-01T00:00:00",
             "days": 85,
             "moving_time": 0,
             "training_load": 0,
@@ -720213,14 +720213,14 @@
             "start_date_local": "2026-10-10T07:06:40",
             "race": false
           },
-          "i194933230": {
-            "id": "i194933230",
-            "name": "Zwift - Tempus Fugit in Watopia",
-            "distance": 38209.75,
-            "moving_time": 4395,
-            "training_load": 82,
+          "i195442412": {
+            "id": "i195442412",
+            "name": "Indoor Cycling",
+            "distance": 25733.03,
+            "moving_time": 3607,
+            "training_load": 36,
             "icu_weight": 79.0,
-            "start_date_local": "2026-10-08T06:22:58",
+            "start_date_local": "2026-10-09T13:39:48",
             "race": false
           },
           "i226557784": {
@@ -720404,8 +720404,8 @@
             "after_kj": 0,
             "label": "All time",
             "start_date_local": "1986-01-01",
-            "end_date_local": "2026-12-31T23:59:59",
-            "days": 251,
+            "end_date_local": "2027-01-01T23:59:59",
+            "days": 252,
             "moving_time": 0,
             "training_load": 0,
             "weight": 79.0,
@@ -722352,8 +722352,8 @@
             "after_kj": 0,
             "label": "All time",
             "start_date_local": "1986-01-01",
-            "end_date_local": "2026-12-31T23:59:59",
-            "days": 251,
+            "end_date_local": "2027-01-01T23:59:59",
+            "days": 252,
             "moving_time": 0,
             "training_load": 0,
             "weight": 79.0,
@@ -724298,7 +724298,7 @@
   "power_curve_summary": [
     {
       "period": "42d",
-      "generated_date": "2026-12-30",
+      "generated_date": "2026-12-31",
       "5s": 1037,
       "15s": 957,
       "30s": 747,
@@ -724312,7 +724312,7 @@
     },
     {
       "period": "84d",
-      "generated_date": "2026-12-30",
+      "generated_date": "2026-12-31",
       "5s": 1037,
       "15s": 957,
       "30s": 821,
@@ -724326,7 +724326,7 @@
     },
     {
       "period": "all",
-      "generated_date": "2026-12-30",
+      "generated_date": "2026-12-31",
       "5s": 1165,
       "15s": 1000,
       "30s": 821,
