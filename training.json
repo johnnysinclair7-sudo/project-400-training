@@ -1,9 +1,9 @@
 {
   "athlete_id": "i597214",
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "period": {
-    "from": "2025-12-31",
-    "to": "2026-12-31"
+    "from": "2026-01-01",
+    "to": "2027-01-01"
   },
   "activities": [
     {
@@ -693023,62 +693023,6 @@
   ],
   "wellness": [
     {
-      "id": "2025-12-31",
-      "ctl": 0.0,
-      "atl": 0.0,
-      "rampRate": 0.0,
-      "ctlLoad": 0.0,
-      "atlLoad": 0.0,
-      "sportInfo": [
-        {
-          "type": "Ride",
-          "eftp": null,
-          "wPrime": null,
-          "pMax": null
-        }
-      ],
-      "updated": "2026-06-05T06:06:50.249+00:00",
-      "weight": null,
-      "restingHR": 40,
-      "hrv": 59.0,
-      "hrvSDNN": null,
-      "menstrualPhase": null,
-      "menstrualPhasePredicted": null,
-      "kcalConsumed": null,
-      "sleepSecs": 23640,
-      "sleepScore": 76.0,
-      "sleepQuality": 3,
-      "avgSleepingHR": null,
-      "soreness": null,
-      "fatigue": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "spO2": null,
-      "systolic": null,
-      "diastolic": null,
-      "hydration": null,
-      "hydrationVolume": null,
-      "readiness": null,
-      "baevskySI": null,
-      "bloodGlucose": null,
-      "lactate": null,
-      "bodyFat": null,
-      "abdomen": null,
-      "vo2max": null,
-      "comments": null,
-      "steps": 11257,
-      "floorsClimbed": null,
-      "respiration": null,
-      "carbohydrates": null,
-      "protein": null,
-      "fatTotal": null,
-      "locked": null,
-      "tempWeight": false,
-      "tempRestingHR": false
-    },
-    {
       "id": "2026-01-01",
       "ctl": 0.0,
       "atl": 0.0,
@@ -713517,6 +713461,62 @@
       "locked": null,
       "tempWeight": false,
       "tempRestingHR": false
+    },
+    {
+      "id": "2027-01-01",
+      "ctl": 81.92163,
+      "atl": 52.855614,
+      "rampRate": -8.083527,
+      "ctlLoad": 0.0,
+      "atlLoad": 0.0,
+      "sportInfo": [
+        {
+          "type": "Ride",
+          "eftp": 339.65097,
+          "wPrime": 29032.395,
+          "pMax": 1148.6589
+        }
+      ],
+      "updated": "2027-01-01T03:06:24.117+00:00",
+      "weight": null,
+      "restingHR": 49,
+      "hrv": null,
+      "hrvSDNN": null,
+      "menstrualPhase": null,
+      "menstrualPhasePredicted": null,
+      "kcalConsumed": null,
+      "sleepSecs": null,
+      "sleepScore": null,
+      "sleepQuality": null,
+      "avgSleepingHR": null,
+      "soreness": null,
+      "fatigue": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "spO2": null,
+      "systolic": null,
+      "diastolic": null,
+      "hydration": null,
+      "hydrationVolume": null,
+      "readiness": null,
+      "baevskySI": null,
+      "bloodGlucose": null,
+      "lactate": null,
+      "bodyFat": null,
+      "abdomen": null,
+      "vo2max": null,
+      "comments": null,
+      "steps": 13783,
+      "floorsClimbed": 24,
+      "respiration": null,
+      "carbohydrates": null,
+      "protein": null,
+      "fatTotal": null,
+      "locked": null,
+      "tempWeight": false,
+      "tempRestingHR": false
     }
   ],
   "power_curves": {
@@ -713527,8 +713527,8 @@
             "id": "42d",
             "after_kj": 0,
             "label": "42 days",
-            "start_date_local": "2026-11-20T00:00:00",
-            "end_date_local": "2027-01-01T00:00:00",
+            "start_date_local": "2026-11-21T00:00:00",
+            "end_date_local": "2027-01-02T00:00:00",
             "days": 43,
             "moving_time": 0,
             "training_load": 0,
@@ -715026,6 +715026,16 @@
           }
         ],
         "activities": {
+          "i218532652": {
+            "id": "i218532652",
+            "name": "Lambeth Road Cycling",
+            "distance": 114696.27,
+            "moving_time": 13083,
+            "training_load": 144,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-05T05:37:25",
+            "race": false
+          },
           "i222917682": {
             "id": "i222917682",
             "name": "Lambeth Road Cycling",
@@ -715086,16 +715096,6 @@
             "start_date_local": "2026-11-29T17:09:12",
             "race": false
           },
-          "i213354049": {
-            "id": "i213354049",
-            "name": "Zwift - Double Espresso in Paris",
-            "distance": 30656.6,
-            "moving_time": 3046,
-            "training_load": 47,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-11-20T02:35:58",
-            "race": false
-          },
           "i214028889": {
             "id": "i214028889",
             "name": "Zwift - SS",
@@ -715124,6 +715124,16 @@
             "training_load": 68,
             "icu_weight": 79.0,
             "start_date_local": "2026-12-23T04:53:36",
+            "race": false
+          },
+          "i213195959": {
+            "id": "i213195959",
+            "name": "Lambeth Road Cycling",
+            "distance": 18804.49,
+            "moving_time": 2487,
+            "training_load": 29,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-11-22T11:04:59",
             "race": false
           },
           "i213558092": {
@@ -715194,8 +715204,8 @@
             "id": "42d",
             "after_kj": 0,
             "label": "42 days",
-            "start_date_local": "2026-11-20T00:00:00",
-            "end_date_local": "2027-01-01T00:00:00",
+            "start_date_local": "2026-11-21T00:00:00",
+            "end_date_local": "2027-01-02T00:00:00",
             "days": 43,
             "moving_time": 0,
             "training_load": 0,
@@ -716693,6 +716703,16 @@
           }
         ],
         "activities": {
+          "i218532652": {
+            "id": "i218532652",
+            "name": "Lambeth Road Cycling",
+            "distance": 114696.27,
+            "moving_time": 13083,
+            "training_load": 144,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-05T05:37:25",
+            "race": false
+          },
           "i222917682": {
             "id": "i222917682",
             "name": "Lambeth Road Cycling",
@@ -716753,16 +716773,6 @@
             "start_date_local": "2026-11-29T17:09:12",
             "race": false
           },
-          "i213354049": {
-            "id": "i213354049",
-            "name": "Zwift - Double Espresso in Paris",
-            "distance": 30656.6,
-            "moving_time": 3046,
-            "training_load": 47,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-11-20T02:35:58",
-            "race": false
-          },
           "i214028889": {
             "id": "i214028889",
             "name": "Zwift - SS",
@@ -716791,6 +716801,16 @@
             "training_load": 68,
             "icu_weight": 79.0,
             "start_date_local": "2026-12-23T04:53:36",
+            "race": false
+          },
+          "i213195959": {
+            "id": "i213195959",
+            "name": "Lambeth Road Cycling",
+            "distance": 18804.49,
+            "moving_time": 2487,
+            "training_load": 29,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-11-22T11:04:59",
             "race": false
           },
           "i213558092": {
@@ -716863,8 +716883,8 @@
             "id": "84d",
             "after_kj": 0,
             "label": "84 days",
-            "start_date_local": "2026-10-09T00:00:00",
-            "end_date_local": "2027-01-01T00:00:00",
+            "start_date_local": "2026-10-10T00:00:00",
+            "end_date_local": "2027-01-02T00:00:00",
             "days": 85,
             "moving_time": 0,
             "training_load": 0,
@@ -718394,6 +718414,26 @@
             "start_date_local": "2026-10-16T07:50:03",
             "race": false
           },
+          "i203616985": {
+            "id": "i203616985",
+            "name": "Ventoux",
+            "distance": 51423.17,
+            "moving_time": 7811,
+            "training_load": 155,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-30T15:27:30",
+            "race": false
+          },
+          "i196022543": {
+            "id": "i196022543",
+            "name": "Zwift - Endurance",
+            "distance": 56935.25,
+            "moving_time": 7578,
+            "training_load": 138,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-11T07:34:37",
+            "race": false
+          },
           "i204775846": {
             "id": "i204775846",
             "name": "Zwift - Endurance",
@@ -718402,6 +718442,16 @@
             "training_load": 105,
             "icu_weight": 79.0,
             "start_date_local": "2026-11-02T20:52:29",
+            "race": false
+          },
+          "i224058190": {
+            "id": "i224058190",
+            "name": "Zwift - Snowman in Watopia",
+            "distance": 96901.2,
+            "moving_time": 10809,
+            "training_load": 189,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-17T22:24:22",
             "race": false
           },
           "i216948304": {
@@ -718414,6 +718464,16 @@
             "start_date_local": "2026-12-01T21:13:04",
             "race": false
           },
+          "i196699841": {
+            "id": "i196699841",
+            "name": "Lambeth Road Cycling",
+            "distance": 69844.25,
+            "moving_time": 7220,
+            "training_load": 122,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-13T05:32:41",
+            "race": false
+          },
           "i196536957": {
             "id": "i196536957",
             "name": "Lambeth Road Cycling",
@@ -718422,6 +718482,16 @@
             "training_load": 81,
             "icu_weight": 79.0,
             "start_date_local": "2026-10-12T06:09:53",
+            "race": false
+          },
+          "i201439222": {
+            "id": "i201439222",
+            "name": "Zwift - FTP Test",
+            "distance": 26395.83,
+            "moving_time": 3602,
+            "training_load": 87,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-25T21:40:49",
             "race": false
           },
           "i212758421": {
@@ -718444,14 +718514,24 @@
             "start_date_local": "2026-10-10T07:06:40",
             "race": false
           },
-          "i195442412": {
-            "id": "i195442412",
-            "name": "Indoor Cycling",
-            "distance": 25733.03,
-            "moving_time": 3607,
-            "training_load": 36,
+          "i215957631": {
+            "id": "i215957631",
+            "name": "Zwift - Endurance",
+            "distance": 76379.3,
+            "moving_time": 8060,
+            "training_load": 116,
             "icu_weight": 79.0,
-            "start_date_local": "2026-10-09T13:39:48",
+            "start_date_local": "2026-11-29T17:09:12",
+            "race": false
+          },
+          "i217828003": {
+            "id": "i217828003",
+            "name": "Zwift - Road to Sky in Watopia",
+            "distance": 181194.7,
+            "moving_time": 29612,
+            "training_load": 420,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-03T16:05:57",
             "race": false
           },
           "i226557784": {
@@ -718474,106 +718554,6 @@
             "start_date_local": "2026-10-22T17:38:00",
             "race": false
           },
-          "i199685660": {
-            "id": "i199685660",
-            "name": "Indoor Cycling",
-            "distance": 34000.11,
-            "moving_time": 3617,
-            "training_load": 83,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-20T18:45:23",
-            "race": false
-          },
-          "i227486332": {
-            "id": "i227486332",
-            "name": "Noosa Road Cycling",
-            "distance": 37826.23,
-            "moving_time": 4190,
-            "training_load": 76,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-12-25T08:32:10",
-            "race": false
-          },
-          "20755754455": {
-            "id": "20755754455",
-            "name": "Zwift - Race: Zwift Racing League 26/27: Fast & Fresh : Open Aqua League Division 2 - Race 5 (A)",
-            "distance": 26642.8,
-            "moving_time": 2308,
-            "training_load": 56,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-27T19:02:12",
-            "race": false
-          },
-          "i203616985": {
-            "id": "i203616985",
-            "name": "Ventoux",
-            "distance": 51423.17,
-            "moving_time": 7811,
-            "training_load": 155,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-30T15:27:30",
-            "race": false
-          },
-          "i196022543": {
-            "id": "i196022543",
-            "name": "Zwift - Endurance",
-            "distance": 56935.25,
-            "moving_time": 7578,
-            "training_load": 138,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-11T07:34:37",
-            "race": false
-          },
-          "i224058190": {
-            "id": "i224058190",
-            "name": "Zwift - Snowman in Watopia",
-            "distance": 96901.2,
-            "moving_time": 10809,
-            "training_load": 189,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-12-17T22:24:22",
-            "race": false
-          },
-          "i196699841": {
-            "id": "i196699841",
-            "name": "Lambeth Road Cycling",
-            "distance": 69844.25,
-            "moving_time": 7220,
-            "training_load": 122,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-13T05:32:41",
-            "race": false
-          },
-          "i201439222": {
-            "id": "i201439222",
-            "name": "Zwift - FTP Test",
-            "distance": 26395.83,
-            "moving_time": 3602,
-            "training_load": 87,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-25T21:40:49",
-            "race": false
-          },
-          "i215957631": {
-            "id": "i215957631",
-            "name": "Zwift - Endurance",
-            "distance": 76379.3,
-            "moving_time": 8060,
-            "training_load": 116,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-11-29T17:09:12",
-            "race": false
-          },
-          "i217828003": {
-            "id": "i217828003",
-            "name": "Zwift - Road to Sky in Watopia",
-            "distance": 181194.7,
-            "moving_time": 29612,
-            "training_load": 420,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-12-03T16:05:57",
-            "race": false
-          },
           "i214904707": {
             "id": "i214904707",
             "name": "Zwift - Race: Stage 3 - Zwift Epic - Watt Goes Up Must Come Down (A)",
@@ -718584,6 +718564,16 @@
             "start_date_local": "2026-11-26T20:30:31",
             "race": false
           },
+          "i199685660": {
+            "id": "i199685660",
+            "name": "Indoor Cycling",
+            "distance": 34000.11,
+            "moving_time": 3617,
+            "training_load": 83,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-20T18:45:23",
+            "race": false
+          },
           "i202460475": {
             "id": "i202460475",
             "name": "Indoor Cycling",
@@ -718592,6 +718582,16 @@
             "training_load": 81,
             "icu_weight": 79.0,
             "start_date_local": "2026-10-28T04:29:28",
+            "race": false
+          },
+          "i227486332": {
+            "id": "i227486332",
+            "name": "Noosa Road Cycling",
+            "distance": 37826.23,
+            "moving_time": 4190,
+            "training_load": 76,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-25T08:32:10",
             "race": false
           },
           "i216561761": {
@@ -718622,6 +718622,16 @@
             "training_load": 122,
             "icu_weight": 79.0,
             "start_date_local": "2026-11-07T17:31:16",
+            "race": false
+          },
+          "20755754455": {
+            "id": "20755754455",
+            "name": "Zwift - Race: Zwift Racing League 26/27: Fast & Fresh : Open Aqua League Division 2 - Race 5 (A)",
+            "distance": 26642.8,
+            "moving_time": 2308,
+            "training_load": 56,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-27T19:02:12",
             "race": false
           }
         }
@@ -718632,8 +718642,8 @@
             "id": "84d",
             "after_kj": 0,
             "label": "84 days",
-            "start_date_local": "2026-10-09T00:00:00",
-            "end_date_local": "2027-01-01T00:00:00",
+            "start_date_local": "2026-10-10T00:00:00",
+            "end_date_local": "2027-01-02T00:00:00",
             "days": 85,
             "moving_time": 0,
             "training_load": 0,
@@ -720163,6 +720173,26 @@
             "start_date_local": "2026-10-16T07:50:03",
             "race": false
           },
+          "i203616985": {
+            "id": "i203616985",
+            "name": "Ventoux",
+            "distance": 51423.17,
+            "moving_time": 7811,
+            "training_load": 155,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-30T15:27:30",
+            "race": false
+          },
+          "i196022543": {
+            "id": "i196022543",
+            "name": "Zwift - Endurance",
+            "distance": 56935.25,
+            "moving_time": 7578,
+            "training_load": 138,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-11T07:34:37",
+            "race": false
+          },
           "i204775846": {
             "id": "i204775846",
             "name": "Zwift - Endurance",
@@ -720171,6 +720201,16 @@
             "training_load": 105,
             "icu_weight": 79.0,
             "start_date_local": "2026-11-02T20:52:29",
+            "race": false
+          },
+          "i224058190": {
+            "id": "i224058190",
+            "name": "Zwift - Snowman in Watopia",
+            "distance": 96901.2,
+            "moving_time": 10809,
+            "training_load": 189,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-17T22:24:22",
             "race": false
           },
           "i216948304": {
@@ -720183,6 +720223,16 @@
             "start_date_local": "2026-12-01T21:13:04",
             "race": false
           },
+          "i196699841": {
+            "id": "i196699841",
+            "name": "Lambeth Road Cycling",
+            "distance": 69844.25,
+            "moving_time": 7220,
+            "training_load": 122,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-13T05:32:41",
+            "race": false
+          },
           "i196536957": {
             "id": "i196536957",
             "name": "Lambeth Road Cycling",
@@ -720191,6 +720241,16 @@
             "training_load": 81,
             "icu_weight": 79.0,
             "start_date_local": "2026-10-12T06:09:53",
+            "race": false
+          },
+          "i201439222": {
+            "id": "i201439222",
+            "name": "Zwift - FTP Test",
+            "distance": 26395.83,
+            "moving_time": 3602,
+            "training_load": 87,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-25T21:40:49",
             "race": false
           },
           "i212758421": {
@@ -720213,14 +720273,24 @@
             "start_date_local": "2026-10-10T07:06:40",
             "race": false
           },
-          "i195442412": {
-            "id": "i195442412",
-            "name": "Indoor Cycling",
-            "distance": 25733.03,
-            "moving_time": 3607,
-            "training_load": 36,
+          "i215957631": {
+            "id": "i215957631",
+            "name": "Zwift - Endurance",
+            "distance": 76379.3,
+            "moving_time": 8060,
+            "training_load": 116,
             "icu_weight": 79.0,
-            "start_date_local": "2026-10-09T13:39:48",
+            "start_date_local": "2026-11-29T17:09:12",
+            "race": false
+          },
+          "i217828003": {
+            "id": "i217828003",
+            "name": "Zwift - Road to Sky in Watopia",
+            "distance": 181194.7,
+            "moving_time": 29612,
+            "training_load": 420,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-03T16:05:57",
             "race": false
           },
           "i226557784": {
@@ -720243,106 +720313,6 @@
             "start_date_local": "2026-10-22T17:38:00",
             "race": false
           },
-          "i199685660": {
-            "id": "i199685660",
-            "name": "Indoor Cycling",
-            "distance": 34000.11,
-            "moving_time": 3617,
-            "training_load": 83,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-20T18:45:23",
-            "race": false
-          },
-          "i227486332": {
-            "id": "i227486332",
-            "name": "Noosa Road Cycling",
-            "distance": 37826.23,
-            "moving_time": 4190,
-            "training_load": 76,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-12-25T08:32:10",
-            "race": false
-          },
-          "20755754455": {
-            "id": "20755754455",
-            "name": "Zwift - Race: Zwift Racing League 26/27: Fast & Fresh : Open Aqua League Division 2 - Race 5 (A)",
-            "distance": 26642.8,
-            "moving_time": 2308,
-            "training_load": 56,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-27T19:02:12",
-            "race": false
-          },
-          "i203616985": {
-            "id": "i203616985",
-            "name": "Ventoux",
-            "distance": 51423.17,
-            "moving_time": 7811,
-            "training_load": 155,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-30T15:27:30",
-            "race": false
-          },
-          "i196022543": {
-            "id": "i196022543",
-            "name": "Zwift - Endurance",
-            "distance": 56935.25,
-            "moving_time": 7578,
-            "training_load": 138,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-11T07:34:37",
-            "race": false
-          },
-          "i224058190": {
-            "id": "i224058190",
-            "name": "Zwift - Snowman in Watopia",
-            "distance": 96901.2,
-            "moving_time": 10809,
-            "training_load": 189,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-12-17T22:24:22",
-            "race": false
-          },
-          "i196699841": {
-            "id": "i196699841",
-            "name": "Lambeth Road Cycling",
-            "distance": 69844.25,
-            "moving_time": 7220,
-            "training_load": 122,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-13T05:32:41",
-            "race": false
-          },
-          "i201439222": {
-            "id": "i201439222",
-            "name": "Zwift - FTP Test",
-            "distance": 26395.83,
-            "moving_time": 3602,
-            "training_load": 87,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-10-25T21:40:49",
-            "race": false
-          },
-          "i215957631": {
-            "id": "i215957631",
-            "name": "Zwift - Endurance",
-            "distance": 76379.3,
-            "moving_time": 8060,
-            "training_load": 116,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-11-29T17:09:12",
-            "race": false
-          },
-          "i217828003": {
-            "id": "i217828003",
-            "name": "Zwift - Road to Sky in Watopia",
-            "distance": 181194.7,
-            "moving_time": 29612,
-            "training_load": 420,
-            "icu_weight": 79.0,
-            "start_date_local": "2026-12-03T16:05:57",
-            "race": false
-          },
           "i214904707": {
             "id": "i214904707",
             "name": "Zwift - Race: Stage 3 - Zwift Epic - Watt Goes Up Must Come Down (A)",
@@ -720353,6 +720323,16 @@
             "start_date_local": "2026-11-26T20:30:31",
             "race": false
           },
+          "i199685660": {
+            "id": "i199685660",
+            "name": "Indoor Cycling",
+            "distance": 34000.11,
+            "moving_time": 3617,
+            "training_load": 83,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-20T18:45:23",
+            "race": false
+          },
           "i202460475": {
             "id": "i202460475",
             "name": "Indoor Cycling",
@@ -720361,6 +720341,16 @@
             "training_load": 81,
             "icu_weight": 79.0,
             "start_date_local": "2026-10-28T04:29:28",
+            "race": false
+          },
+          "i227486332": {
+            "id": "i227486332",
+            "name": "Noosa Road Cycling",
+            "distance": 37826.23,
+            "moving_time": 4190,
+            "training_load": 76,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-12-25T08:32:10",
             "race": false
           },
           "i216561761": {
@@ -720391,6 +720381,16 @@
             "training_load": 122,
             "icu_weight": 79.0,
             "start_date_local": "2026-11-07T17:31:16",
+            "race": false
+          },
+          "20755754455": {
+            "id": "20755754455",
+            "name": "Zwift - Race: Zwift Racing League 26/27: Fast & Fresh : Open Aqua League Division 2 - Race 5 (A)",
+            "distance": 26642.8,
+            "moving_time": 2308,
+            "training_load": 56,
+            "icu_weight": 79.0,
+            "start_date_local": "2026-10-27T19:02:12",
             "race": false
           }
         }
@@ -720404,8 +720404,8 @@
             "after_kj": 0,
             "label": "All time",
             "start_date_local": "1986-01-01",
-            "end_date_local": "2027-01-01T23:59:59",
-            "days": 252,
+            "end_date_local": "2027-01-02T23:59:59",
+            "days": 253,
             "moving_time": 0,
             "training_load": 0,
             "weight": 79.0,
@@ -722352,8 +722352,8 @@
             "after_kj": 0,
             "label": "All time",
             "start_date_local": "1986-01-01",
-            "end_date_local": "2027-01-01T23:59:59",
-            "days": 252,
+            "end_date_local": "2027-01-02T23:59:59",
+            "days": 253,
             "moving_time": 0,
             "training_load": 0,
             "weight": 79.0,
@@ -724298,7 +724298,7 @@
   "power_curve_summary": [
     {
       "period": "42d",
-      "generated_date": "2026-12-31",
+      "generated_date": "2027-01-01",
       "5s": 1037,
       "15s": 957,
       "30s": 747,
@@ -724312,7 +724312,7 @@
     },
     {
       "period": "84d",
-      "generated_date": "2026-12-31",
+      "generated_date": "2027-01-01",
       "5s": 1037,
       "15s": 957,
       "30s": 821,
@@ -724326,7 +724326,7 @@
     },
     {
       "period": "all",
-      "generated_date": "2026-12-31",
+      "generated_date": "2027-01-01",
       "5s": 1165,
       "15s": 1000,
       "30s": 821,
